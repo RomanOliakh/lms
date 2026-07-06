@@ -1,0 +1,6 @@
+/* Tailwind v4 compile entry for /design-sync. Imports the app's globals (tokens +
+   @theme + base layer) and ensures the authored previews are scanned so their
+   utility classes ship. cfg.buildCmd compiles this → .design-sync/compiled.css,
+   which cfg.cssEntry copies into the bundle. Committed as a durable sync input. */
+@import "../app/globals.css";
+@source "./previews";
