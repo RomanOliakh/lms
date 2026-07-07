@@ -1,0 +1,40 @@
+{
+  "pkg": "lms",
+  "globalName": "LmsUI",
+  "projectId": "9bba04d6-cdb5-422e-aa79-076e26e3eeb0",
+  "shape": "package",
+  "entry": "./.design-sync/ds-entry.ts",
+  "srcDir": "components/ui",
+  "tsconfig": "tsconfig.json",
+  "cssEntry": "./.design-sync/compiled.css",
+  "buildCmd": "npx --yes @tailwindcss/cli@4.3.0 -i .design-sync/tw-entry.css -o .design-sync/compiled.css",
+  "guidelinesGlob": ["lms-design-system.md"],
+  "readmeHeader": ".design-sync/conventions.md",
+  "extraFonts": [".design-sync/fonts/inter.css"],
+  "runtimeFontPrefixes": ["JetBrains Mono"],
+  "componentSrcMap": {
+    "Button": "components/ui/button.tsx",
+    "Badge": "components/ui/badge.tsx",
+    "Card": "components/ui/card.tsx",
+    "Input": "components/ui/input.tsx",
+    "Label": "components/ui/label.tsx",
+    "Select": "components/ui/select.tsx",
+    "Tabs": "components/ui/tabs.tsx",
+    "Progress": "components/ui/progress.tsx"
+  },
+  "overrides": {
+    "Card": { "cardMode": "column" },
+    "Progress": { "cardMode": "column" },
+    "Tabs": { "cardMode": "column" }
+  },
+  "dtsPropsFor": {
+    "Button": "/** Visual style. */\n  variant?: \"default\" | \"outline\" | \"secondary\" | \"ghost\" | \"destructive\" | \"link\";\n  /** Control size (icon-* are square icon-only buttons). */\n  size?: \"default\" | \"xs\" | \"sm\" | \"lg\" | \"icon\" | \"icon-xs\" | \"icon-sm\" | \"icon-lg\";\n  disabled?: boolean;\n  type?: \"button\" | \"submit\" | \"reset\";\n  className?: string;\n  children?: React.ReactNode;\n  onClick?: React.MouseEventHandler<HTMLButtonElement>;\n  /** Render as a different element/component (base-ui slot pattern). */\n  render?: React.ReactElement;",
+    "Badge": "/** Visual style. */\n  variant?: \"default\" | \"secondary\" | \"destructive\" | \"outline\" | \"ghost\" | \"link\";\n  className?: string;\n  children?: React.ReactNode;\n  /** Render as a different element/component (base-ui slot pattern). */\n  render?: React.ReactElement;",
+    "Card": "/** Density. */\n  size?: \"default\" | \"sm\";\n  className?: string;\n  children?: React.ReactNode;",
+    "Input": "type?: React.HTMLInputTypeAttribute;\n  placeholder?: string;\n  value?: string;\n  defaultValue?: string;\n  disabled?: boolean;\n  readOnly?: boolean;\n  required?: boolean;\n  name?: string;\n  className?: string;\n  onChange?: React.ChangeEventHandler<HTMLInputElement>;",
+    "Label": "htmlFor?: string;\n  className?: string;\n  children?: React.ReactNode;",
+    "Select": "/** Controlled selected value. */\n  value?: string;\n  defaultValue?: string;\n  onValueChange?: (value: string) => void;\n  open?: boolean;\n  defaultOpen?: boolean;\n  onOpenChange?: (open: boolean) => void;\n  disabled?: boolean;\n  name?: string;\n  required?: boolean;\n  /** Compose with SelectTrigger, SelectValue, SelectContent, SelectItem, etc. */\n  children?: React.ReactNode;",
+    "Tabs": "/** Controlled active tab value. */\n  value?: string;\n  defaultValue?: string;\n  onValueChange?: (value: string) => void;\n  orientation?: \"horizontal\" | \"vertical\";\n  className?: string;\n  /** Compose with TabsList, TabsTrigger, TabsContent. */\n  children?: React.ReactNode;",
+    "Progress": "/** Completion 0–max (null = indeterminate). */\n  value?: number | null;\n  max?: number;\n  className?: string;\n  children?: React.ReactNode;"
+  }
+}
